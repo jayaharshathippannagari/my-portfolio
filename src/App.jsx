@@ -131,7 +131,6 @@ function App() {
               <img src={profile.photo} alt={`${profile.name}, Java Backend Developer`} onError={(event) => { event.currentTarget.style.display = 'none'; }} />
               <div className="portrait-caption"><span className="availability-dot" /> Open to meaningful opportunities</div>
             </div>
-            <div className="hero-note"><span className="note-bracket">{'{ }'}</span><span>Thoughtful code.<br /><strong>Reliable systems.</strong></span></div>
           </div>
           <a className="hero-scroll" href="#about"><span>SCROLL TO EXPLORE</span><span className="scroll-line" /></a>
         </section>

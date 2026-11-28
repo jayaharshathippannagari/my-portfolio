@@ -6,7 +6,7 @@ export const profile = {
   github: 'https://github.com/jayaharsha115',
   linkedin: 'https://www.linkedin.com/in/jayaharsha-vardhan-reddy-thippannagari-1a9546216',
   email: 'jayaharshathippannagari@gmail.com',
-  photo: '/images/profile.jpg',
+  photo: '/images/myPhoto.jpeg',
   resume: '',
 };
 

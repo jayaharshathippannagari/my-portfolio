@@ -107,11 +107,7 @@ Update portfolio content in `src/data.js`:
 - Projects
 - Education
 
-Add the original photograph to:
-
-```text
-public/images/profile.jpg
-```
+The current profile photo at `/images/myPhoto.jpeg` is used as the browser-tab favicon only. The Home portrait uses a placeholder image. To use your photo in the Home portrait as well, set `profile.photo` in `src/data.js` to `/images/myPhoto.jpeg`.
 
 Add a resume PDF under `public/` and set `profile.resume` in `src/data.js` to enable both download buttons. For example:
 
